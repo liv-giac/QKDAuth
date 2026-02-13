@@ -1,0 +1,59 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Polimi\\Downloads\\QKDAuth-main(1)\\QKDAuth-main\\DLL build files\\my_mono\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05184CB9-425B-4697-9A4A-A8D4A1C2FA58}|my_mono.vcxproj|C:\\Users\\Polimi\\Downloads\\QKDAuth-main(1)\\QKDAuth-main\\DLL build files\\my_mono\\my_mono.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{05184CB9-425B-4697-9A4A-A8D4A1C2FA58}|my_mono.vcxproj|solutionrelative:my_mono.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05184CB9-425B-4697-9A4A-A8D4A1C2FA58}|my_mono.vcxproj|C:\\Users\\Polimi\\Downloads\\QKDAuth-main(1)\\QKDAuth-main\\DLL build files\\my_mono\\my_mono.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{05184CB9-425B-4697-9A4A-A8D4A1C2FA58}|my_mono.vcxproj|solutionrelative:my_mono.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "my_mono.h",
+              "DocumentMoniker": "C:\\Users\\Polimi\\Downloads\\QKDAuth-main(1)\\QKDAuth-main\\DLL build files\\my_mono\\my_mono.h",
+              "RelativeDocumentMoniker": "my_mono.h",
+              "ToolTip": "C:\\Users\\Polimi\\Downloads\\QKDAuth-main(1)\\QKDAuth-main\\DLL build files\\my_mono\\my_mono.h",
+              "RelativeToolTip": "my_mono.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-13T11:10:27.824Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "my_mono.cpp",
+              "DocumentMoniker": "C:\\Users\\Polimi\\Downloads\\QKDAuth-main(1)\\QKDAuth-main\\DLL build files\\my_mono\\my_mono.cpp",
+              "RelativeDocumentMoniker": "my_mono.cpp",
+              "ToolTip": "C:\\Users\\Polimi\\Downloads\\QKDAuth-main(1)\\QKDAuth-main\\DLL build files\\my_mono\\my_mono.cpp",
+              "RelativeToolTip": "my_mono.cpp",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-13T11:12:34.554Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
